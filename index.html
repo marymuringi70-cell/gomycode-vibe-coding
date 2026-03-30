@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mary Alice - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --hero-gradient: linear-gradient(to bottom right, rgba(0,0,0,0.7), rgba(0,0,0,0.9));
+    }
+
+    body {
+      background-image: url("assets/hero-bg.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen font-sans">
+
+  <main class="min-h-screen">
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+
+      <!-- Overlay only (removed duplicate image layer) -->
+      <div
+        class="absolute inset-0"
+        style="background: var(--hero-gradient); opacity: 0.92;"
+      ></div>
+
+      <!-- Decorative shapes -->
+      <div class="absolute top-20 right-20 w-72 h-72 rounded-full bg-purple-500 opacity-20 blur-3xl"></div>
+      <div class="absolute bottom-20 left-10 w-96 h-96 rounded-full bg-blue-500 opacity-10 blur-3xl"></div>
+
+      <!-- Content -->
+      <div class="relative z-10 max-w-3xl mx-auto px-6 text-center text-white">
+
+        <!-- Tag -->
+        <span class="inline-block px-4 py-1.5 mb-8 rounded-full text-sm font-medium tracking-wider uppercase bg-purple-500/20 border border-purple-400/30">
+          Frontend Developer
+        </span>
+
+        <!-- Name -->
+        <h1 class="text-6xl md:text-6xl font-extrabold tracking-tight mb-6 leading-[0.95]">
+          Mary Alice
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-lg md:text-xl text-gray-300 max-w-xl mx-auto mb-6 leading-relaxed opacity-80">
+          Crafting beautiful, responsive interfaces with clean code and pixel-perfect attention to detail.
+        </p>
+
+        
+
+
+        <!-- CTA -->
+        <a
+          href="#projects"
+          class="inline-flex items-center gap-2 px-8 py-4 rounded-lg bg-purple-500 text-white font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5"
+        >
+          View My Projects
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
